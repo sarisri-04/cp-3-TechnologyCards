@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Write CSS code here */
+.app-container {
+  min-height: 100vh;
+  background-color: #f4faff;
+  padding: 20px;
+}
+
+.cards-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.main-heading {
+  color: #171f46;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #64748b;
+  font-size: 16px;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
